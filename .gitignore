@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.onnx
+*.plan
+*.engine
+*.pt
+*.safetensors
+data/
+checkpoints/
+logs/
